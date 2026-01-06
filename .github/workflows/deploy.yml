@@ -41,6 +41,6 @@ jobs:
             sudo docker pull ${{ secrets.GCP_REGION }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/my-repo/screenglow:latest && \
             sudo docker stop screenglow || true && \
             sudo docker rm screenglow || true && \
-            sudo docker run -d -p 5174:5174 --name screenglow ${{ secrets.GCP_REGION }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/my-repo/screenglow:latest" \
+            sudo docker run -d -p 5174:3000 --name screenglow ${{ secrets.GCP_REGION }}-docker.pkg.dev/${{ secrets.GCP_PROJECT_ID }}/my-repo/screenglow:latest" \
             -- -o StrictHostKeyChecking=no
           
