@@ -243,10 +243,10 @@ const ImageEditor: React.FC<ImageEditorProps> = ({ image, onSave, onCancel }) =>
                 </div>
 
                 {/* Main Content */}
-                <div className="flex-1 flex overflow-hidden">
+                <div className="flex-1 flex flex-col md:flex-row overflow-hidden">
 
                     {/* Canvas Area */}
-                    <div className="flex-1 bg-[#121214] relative p-8 flex items-center justify-center overflow-hidden bg-[radial-gradient(#27272a_1px,transparent_1px)] [background-size:16px_16px]">
+                    <div className="w-full shrink-0 h-[45%] md:h-full md:flex-1 bg-[#121214] relative p-8 flex items-center justify-center overflow-hidden bg-[radial-gradient(#27272a_1px,transparent_1px)] [background-size:16px_16px]">
                         {/* 
                    We need a wrapper that rotates/flips, and then the crop overlay stays ON TOP of that wrapper 
                    and is relative to it.
@@ -304,7 +304,7 @@ const ImageEditor: React.FC<ImageEditorProps> = ({ image, onSave, onCancel }) =>
                     </div>
 
                     {/* Controls Sidebar */}
-                    <div className="w-80 bg-zinc-900 border-l border-zinc-800 p-6 space-y-8 overflow-y-auto z-20">
+                    <div className="w-full md:w-80 bg-zinc-900 border-t md:border-t-0 md:border-l border-zinc-800 p-6 space-y-8 overflow-y-auto z-20 flex-1 md:flex-none">
                         <section>
                             <label className="text-xs font-semibold text-zinc-500 uppercase tracking-wider mb-4 block">Transform</label>
                             <div className="grid grid-cols-3 gap-2">

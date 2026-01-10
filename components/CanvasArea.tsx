@@ -84,7 +84,7 @@ const CanvasArea: React.FC<CanvasAreaProps> = ({ images, editorState, onRemoveIm
       if (containerRef.current && canvasRef.current) {
         const container = containerRef.current.getBoundingClientRect();
 
-        const padding = 64;
+        const padding = window.innerWidth < 768 ? 32 : 64;
         const availableW = container.width - padding;
         const availableH = container.height - padding;
 
@@ -116,7 +116,7 @@ const CanvasArea: React.FC<CanvasAreaProps> = ({ images, editorState, onRemoveIm
   return (
     <div
       ref={containerRef}
-      className="flex-1 w-full h-full bg-[#121214] relative overflow-hidden flex items-center justify-center p-4 bg-[radial-gradient(#27272a_1px,transparent_1px)] [background-size:16px_16px]"
+      className="w-full shrink-0 h-[45dvh] md:h-full md:flex-1 bg-[#121214] relative overflow-hidden flex items-center justify-center p-2 md:p-4 bg-[radial-gradient(#27272a_1px,transparent_1px)] [background-size:16px_16px]"
     >
       <div
         style={{

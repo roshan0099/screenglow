@@ -146,7 +146,7 @@ const App: React.FC = () => {
   const isEditor = images.length > 0;
 
   return (
-    <div className={`w-full bg-zinc-950 text-white selection:bg-indigo-500/30 ${isEditor ? 'h-[100dvh] overflow-hidden flex' : 'min-h-screen flex flex-col'}`}>
+    <div className={`w-full bg-zinc-950 text-white selection:bg-indigo-500/30 ${isEditor ? 'h-[100dvh] overflow-hidden flex flex-col md:flex-row' : 'min-h-screen flex flex-col'}`}>
       <input
         type="file"
         ref={fileInputRef}

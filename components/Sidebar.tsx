@@ -113,7 +113,7 @@ const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onExport, onShareX, 
   };
 
   return (
-    <div className="w-80 bg-[#18181b] border-l border-[#27272a] h-full flex flex-col overflow-y-auto z-10 shrink-0 shadow-2xl">
+    <div className="w-full md:w-80 bg-[#18181b] border-t md:border-t-0 md:border-l border-[#27272a] h-full flex-1 md:flex-none flex flex-col overflow-hidden z-10 shrink-0 shadow-2xl order-2 md:order-none">
       <div className="p-4 border-b border-[#27272a] sticky top-0 bg-[#18181b]/95 backdrop-blur z-20">
         <div className="flex items-center justify-between">
           <button
@@ -130,7 +130,7 @@ const Sidebar: React.FC<SidebarProps> = ({ state, onChange, onExport, onShareX, 
         </div>
       </div>
 
-      <div className="p-6 space-y-8 pb-24">
+      <div className="flex-1 overflow-y-auto p-6 space-y-8 pb-24">
 
         {/* Layout Controls */}
         <section>
